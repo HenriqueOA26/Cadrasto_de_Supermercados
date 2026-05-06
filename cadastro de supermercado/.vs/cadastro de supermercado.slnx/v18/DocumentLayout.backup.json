@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\henrique.oandreotti\\Documents\\Centro_Pokemon\\cadastro de supermercado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F6C1B53-AACC-4EB4-9BEF-FCD0391E64AF}|cadastro de supermercado\\cadastro de supermercado.csproj|c:\\users\\henrique.oandreotti\\documents\\centro_pokemon\\cadastro de supermercado\\cadastro de supermercado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F6C1B53-AACC-4EB4-9BEF-FCD0391E64AF}|cadastro de supermercado\\cadastro de supermercado.csproj|solutionrelative:cadastro de supermercado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\henrique.oandreotti\\Documents\\Centro_Pokemon\\cadastro de supermercado\\cadastro de supermercado\\Program.cs",
+              "RelativeDocumentMoniker": "cadastro de supermercado\\Program.cs",
+              "ToolTip": "C:\\Users\\henrique.oandreotti\\Documents\\Centro_Pokemon\\cadastro de supermercado\\cadastro de supermercado\\Program.cs*",
+              "RelativeToolTip": "cadastro de supermercado\\Program.cs*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T18:59:11.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

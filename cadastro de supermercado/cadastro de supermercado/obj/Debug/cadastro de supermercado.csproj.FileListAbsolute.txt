@@ -1,0 +1,7 @@
+C:\Users\henrique.oandreotti\Documents\Centro_Pokemon\cadastro de supermercado\cadastro de supermercado\bin\Debug\cadastro de supermercado.exe.config
+C:\Users\henrique.oandreotti\Documents\Centro_Pokemon\cadastro de supermercado\cadastro de supermercado\bin\Debug\cadastro de supermercado.exe
+C:\Users\henrique.oandreotti\Documents\Centro_Pokemon\cadastro de supermercado\cadastro de supermercado\bin\Debug\cadastro de supermercado.pdb
+C:\Users\henrique.oandreotti\Documents\Centro_Pokemon\cadastro de supermercado\cadastro de supermercado\obj\Debug\cadastro de supermercado.csproj.AssemblyReference.cache
+C:\Users\henrique.oandreotti\Documents\Centro_Pokemon\cadastro de supermercado\cadastro de supermercado\obj\Debug\cadastro de supermercado.csproj.CoreCompileInputs.cache
+C:\Users\henrique.oandreotti\Documents\Centro_Pokemon\cadastro de supermercado\cadastro de supermercado\obj\Debug\cadastro de supermercado.exe
+C:\Users\henrique.oandreotti\Documents\Centro_Pokemon\cadastro de supermercado\cadastro de supermercado\obj\Debug\cadastro de supermercado.pdb
